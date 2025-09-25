@@ -1,0 +1,4 @@
+"Host","ESAPrcs","LicSrv","LVS","ZooKpr","PuppetSrv","Puppet","Cassandra","ActvAlrm"
+"cen-hn-eda-01.clarogt.americamovil.ca","UP","UP","UP","UP","UP","UP","UP","3"
+"cen-hn-eda-02.clarogt.americamovil.ca","UP","UP","UP","UP","-","UP","UP","6"
+"cen-hn-eda-03.clarogt.americamovil.ca","UP","-","-","UP","-","UP","UP","3"

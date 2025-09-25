@@ -1,0 +1,4 @@
+"Host","ESAPrcs","LicSrv","LVS","ZooKpr","PuppetSrv","Puppet","Cassandra","ActvAlrm"
+"rom-rg-eda-01.telecom.americamovil.ca","UP","UP","UP","UP","UP","UP","UP","4"
+"rom-rg-eda-02.telecom.americamovil.ca","UP","UP","UP","UP","-","UP","UP","4"
+"rom-rg-eda-03.telecom.americamovil.ca","UP","-","-","UP","-","UP","UP","5"
